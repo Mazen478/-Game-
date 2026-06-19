@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لعبة لملك 🎮</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="neb neb-1"></div>
+<div class="neb neb-2"></div>
+<canvas id="canvas"></canvas>
+
+<div class="page">
+
+  <header class="header">
+    <span class="eyebrow">a little game for</span>
+    <h1 class="title">Malak</h1>
+    <p class="header-sub">لاقي الأزواج… وفي الآخر هتلاقي مفاجأة</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-num" id="moves">0</div>
+      <div class="stat-lbl">محاولات</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num"><span id="pairs">0</span>/8</div>
+      <div class="stat-lbl">أزواج</div>
+    </div>
+  </div>
+
+  <p class="hint-text">دوسي على بطاقتين تشوفي لو متطابقين</p>
+
+  <div class="grid" id="grid"></div>
+
+  <button id="reset-btn">ابدأ من جديد</button>
+
+  <p class="footer">made with love &nbsp;·&nbsp; only for you</p>
+
+</div>
+
+<!-- WIN OVERLAY -->
+<div id="win-overlay">
+  <div class="win-box">
+    <span class="win-emoji">🎉</span>
+    <h2 class="win-title">كسبتِ يا ملك!</h2>
+
+    <div class="win-card">
+      <p class="win-msg">
+        كنت متأكد إنك هتلاقي كل الأزواج…
+        بس الحقيقة إن أنا وإنتِ كنا أصلاً أكتر زوج متطابق
+        من أول يوم اتقابلنا فيه.
+      </p>
+    </div>
+
+    <p class="win-sign">— بحبك يا ملك 💗</p>
+    <p class="win-stats">خلصتي في <span id="win-moves">0</span> محاولة</p>
+
+    <button id="play-again">العب تاني</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
